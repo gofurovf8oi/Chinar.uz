@@ -8,7 +8,7 @@ import Section_img7 from './images/Section_img7.png'
 import Section_img8 from './images/Section_img8.png'
 import Section_img9 from './images/Section_img9.png'
 import Section_img10 from "./images/Section_img10.png"
-import Counter from "../../../counter"
+
 function Section() {
   return (
     <div className="py-10 px-4 max-w-7xl mx-auto">
