@@ -1,6 +1,5 @@
  
- import Counter from "../../../counter";
-function Sidaber() {
+ function Sidaber() {
   return (
     <section className="bg-white py-10">
       <div className="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row gap-10">
